@@ -1,0 +1,10 @@
+[package]
+name = "bevy_exponential_height_fog"
+version = "0.1.0"
+edition = "2024"
+authors = ["Paulius Uza"]
+license = "MIT OR Apache-2.0"
+description = "Standalone exponential height fog extension for Bevy volumetric fog."
+
+[dependencies]
+bevy = { version = "0.18.1", default-features = false, features = ["3d"] }
